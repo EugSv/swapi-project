@@ -26,3 +26,19 @@ pip install -r requirements.txt
 ```shell script
 pytest
 ```
+
+## Запуск скрипта
+```shell script
+python swapi.py
+```
+
+После запуска в папке `data/` появятся файлы с данными из Star Wars API:
+```
+data/
+├── films.txt
+├── people.txt
+├── planets.txt
+├── species.txt
+├── starships.txt
+└── vehicles.txt
+```
